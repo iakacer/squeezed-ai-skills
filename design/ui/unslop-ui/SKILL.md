@@ -18,24 +18,24 @@ If something on the screen isn't useful, remove it. Keep the rest consistent, an
 5. **Check again** in the same widths and states, and confirm nothing useful went missing. Removing text from the screen must not remove a control's accessible name.
 6. **Report** what changed, by screen, and name anything you left alone on purpose.
 
-**What the user chose wins.** If they asked for a color, a font, a layout or a wording, or picked it from options, keep it and mention the conflict instead of overriding it. Never remove information or a feature just to look cleaner. If a fix would, propose it.
+**What the user chose wins.** If they asked for a colour, a font, a layout or a wording, or picked it from options, keep it and mention the conflict instead of overriding it. Never remove information or a feature just to look cleaner. If a fix would, propose it.
 
 ## 1. Decoration
 
 | # | The tell | Do this | Leave it when |
 | --- | --- | --- | --- |
-| 1 | A colored stripe down the left of rows or cards | Drop it. Separate with space or a quiet fill | The color is a real key, like a calendar's own colors |
-| 2 | Gradients, glows and colored shadows on cards, text or buttons | One flat color | It is a mask that hints at more to scroll |
+| 1 | A coloured stripe down the left of rows or cards | Drop it. Separate with space or a quiet fill | The colour is a real key, like a calendar's own colours |
+| 2 | Gradients, glows and coloured shadows on cards, text or buttons | One flat colour | It is a mask that hints at more to scroll |
 | 3 | Emoji standing in for icons | One set of line icons, same size and stroke | The person typed the emoji |
 | 4 | A sparkle icon on anything a model does | Name the action in words, no icon | Never |
 | 5 | Pulsing "live" dots on things that aren't live | Show one only on what is happening right now | It reflects real state that updates |
-| 6 | Different colors for icons, tags or subtitles just for variety | Neutral by default. Color means one thing: selected, urgent, wrong | The color itself is the data |
+| 6 | Different colours for icons, tags or subtitles just for variety | Neutral by default. Colour means one thing: selected, urgent, wrong | The colour itself is the data |
 | 7 | Boxes inside boxes, and a border around every group | Group with space and a heading. At most one line between groups | A dense table needs its rules |
 | 8 | Illustrated or generated stand-ins where a photo belongs | A real photo, or a plain empty space that offers to add one | Never invent a picture of a real thing |
 | 9 | An arrow after the words on a button | Just the words | A chevron on a row that opens something, or ↗ on a link that leaves the app |
 | 10 | Grid lines or dots behind a page or a hero | A plain background | The grid is a tool, as on a drawing canvas or a chart |
 | 11 | 01, 02, 03 beside things that have no order | Drop the numbers | They are real steps, done in that order |
-| 12 | A cream page, serif headings and a terracotta button, whatever the product is | Take the colors and type from the subject itself | It is the brand's own look |
+| 12 | A cream page, serif headings and a terracotta button, whatever the product is | Take the colours and type from the subject itself | It is the brand's own look |
 | 13 | The font and icons every generator starts with, unchanged (often Inter and Lucide) | A typeface that suits the subject, and icons as heavy as its strokes | The app should feel native to its platform, so it uses the system font |
 
 ## 2. Words
@@ -60,7 +60,7 @@ If something on the screen isn't useful, remove it. Keep the rest consistent, an
 | --- | --- | --- | --- |
 | 25 | Several filled buttons competing in one view | One filled button for the main action. The rest quiet | - |
 | 26 | A status badge on every row | Badge only the exceptions. Normal needs no label | People scan for that status all day |
-| 27 | A new font size for every element | Three or four sizes. Use weight and color for the rest | Inputs on phones stay at 16px or more, or iOS zooms in |
+| 27 | A new font size for every element | Three or four sizes. Use weight and colour for the rest | Inputs on phones stay at 16px or more, or iOS zooms in |
 | 28 | Stats, filters and metadata nobody asked for | Second pass: delete until the main content comes first | The filter is how people find things |
 | 29 | One setting is a switch, the next a checkbox, the next a menu | One component for one kind of job | The choices really differ |
 | 30 | Placement that ignores how good apps do it, like a total far from the pay button | Look at three real apps that do this job, then follow what they share | - |
@@ -75,7 +75,7 @@ If something on the screen isn't useful, remove it. Keep the rest consistent, an
 | 34 | Left edges, field widths and buttons that are 1 to 8px apart | One left edge and one right edge per column. Zero difference, measured | - |
 | 35 | Content that gets wider or narrower from page to page | The same width and side margins on every page and tab | - |
 | 36 | Gaps that vary for no reason | Pick a short scale (4, 8, 12, 16, 24, 32). Same relationship, same gap | - |
-| 37 | Screens that look like different apps: one title centered and the next not, other button shapes, other row heights | Same title size and place, same rows, same button shape and place, same use of capitals | - |
+| 37 | Screens that look like different apps: one title centred and the next not, other button shapes, other row heights | Same title size and place, same rows, same button shape and place, same use of capitals | - |
 | 38 | Numbers in a column that start at the left, so the decimal points wander | Align right, same number of decimals, `font-variant-numeric: tabular-nums` | The number is a name, like a phone or order number |
 | 39 | A rounded card holding pictures and buttons with unrelated corners | Inner radius = outer radius minus the gap between them, the same for everything at that level | The gap is wider than the outer radius. Then use one small radius |
 | 40 | Facts strung on one line with dots, bars or slashes | Give each fact its own column or line. Put the one people compare, like the price, at the right edge | Breadcrumbs, dates and fractions |
@@ -84,7 +84,7 @@ If something on the screen isn't useful, remove it. Keep the rest consistent, an
 
 Watch for the usual causes: an empty wrapper that still takes part in a flex or grid `gap`, a `min-height` kept for something hidden, paddings from two parents adding up, and optical extras such as a 2px inset on text under a picture.
 
-## 5. Behavior
+## 5. Behaviour
 
 | # | The tell | Do this | Leave it when |
 | --- | --- | --- | --- |
