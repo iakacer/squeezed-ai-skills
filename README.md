@@ -2,7 +2,7 @@
 
 A collection of agent skills I use or like, for Claude Code, Cursor, Codex and other agents, grouped by what they're for.
 
-## How this repo is organized
+## How this repo is organised
 
 - Each skill lives in exactly one folder, `<category>/<subcategory>/<name>/`, chosen by its main purpose.
 - Other areas it touches are listed as tags.
@@ -17,7 +17,7 @@ To add a skill, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Skill | What it does | Tags | Source | Status |
 | --- | --- | --- | --- | --- |
-| [unslop-ui](design/ui/unslop-ui) | 50 checks that find and fix what makes an interface look AI-generated | `ui` `color` `icons` `typography` `copywriting` `accessibility` | [una/unslop-ui](https://github.com/una/unslop-ui), based on [@gkurttech](https://x.com/gkurttech)'s How to unslop your UI, parts 1–5 | Using |
+| [unslop-ui](design/ui/unslop-ui) | 50 checks that find and fix what makes an interface look AI-generated | `ui` `colour` `icons` `typography` `copywriting` `accessibility` | [una/unslop-ui](https://github.com/una/unslop-ui), based on [@gkurttech](https://x.com/gkurttech)'s How to unslop your UI, parts 1–5 | Using |
 
 ### UX
 
@@ -27,7 +27,7 @@ To add a skill, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Related: [unslop-ui](design/ui/unslop-ui)
 
-### Color
+### Colour
 
 Related: [unslop-ui](design/ui/unslop-ui)
 
@@ -125,4 +125,4 @@ Copy `<category>/<subcategory>/<name>/SKILL.md` to `~/.claude/skills/<name>/SKIL
 
 ## Credits
 
-Each skill keeps its original author and license in its own folder.
+Each skill keeps its original author and licence in its own folder.
